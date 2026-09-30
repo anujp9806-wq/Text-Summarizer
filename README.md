@@ -302,7 +302,7 @@ Contributions are welcome!
 
 ## 👤 Author
 
-**Anuj P**
+**Anuj **
 GitHub: [@anujp9806-wq](https://github.com/anujp9806-wq)
 
 ---
